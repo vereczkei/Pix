@@ -1,0 +1,6 @@
+Pix app
+1. Töltsd fel a mappa tartalmát HTTPS tárhelyre (pl. GitHub Pages, Netlify).
+2. Nyisd meg a címet a telefonon Chrome-ban.
+3. Menü > Alkalmazás telepítése / Hozzáadás a kezdőképernyőhöz.
+Az első megnyitáshoz internet kell. Módosítás után a sw.js-ben növeld a verziót (pix-v4 -> pix-v5).
+A szövegek az index.html-ben a "Pix szövegei" résznél vannak.
